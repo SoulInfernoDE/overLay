@@ -10,6 +10,7 @@ const ALLOWED = new Set([
   'Apache-2.0',
   'Apache-2.0 WITH LLVM-exception',
   'MIT',
+  '0BSD',
   'BSD-2-Clause',
   'BSD-3-Clause',
   'ISC',

@@ -9,6 +9,8 @@
 
 > Deutsche Fassung. Englisches Original: [README.md](README.md)
 
+> **Pausiert.** Die Entwicklung von overLay ruht auf unbestimmte Zeit, und dieses Repository ist archiviert (nur lesbar): Es gibt keine Updates, keine Sicherheitskorrekturen und keine Antworten auf Issues oder Pull Requests. [v0.1.0](https://github.com/SoulInfernoDE/overLay/releases/tag/v0.1.0) ist der letzte Stand. Forks sind im Rahmen der Lizenz willkommen.
+
 **overLay** ist ein schlanker, quelloffener Overlay-Manager für Spiele unter **Linux (nativ, Wine, Proton)** und **Windows**. Er installiert und startet **Overlay-Mods**: kleine Web-Apps, die Live-Informationen über dem Spiel anzeigen, zum Beispiel einen Deck-Tracker für Hearthstone.
 
 Der Launcher orientiert sich am Dock-Look bekannter Overlay-Plattformen, overLay ist aber klein und transparent gebaut:

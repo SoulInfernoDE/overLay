@@ -9,6 +9,8 @@
 
 > English original. German version: [README.de.md](README.de.md)
 
+> **Paused.** Development of overLay is on hold for an indefinite time, and this repository is archived (read-only): there are no updates, no security fixes and no answers to issues or pull requests. [v0.1.0](https://github.com/SoulInfernoDE/overLay/releases/tag/v0.1.0) is the last state. You are welcome to fork it under its license.
+
 **overLay** is a lean, open-source overlay manager for games on **Linux (native, Wine, Proton)** and **Windows**. It installs and runs **overlay mods**: small web apps that show live game information on top of your game, such as a Hearthstone deck tracker.
 
 The launcher is inspired by the dock-based look of popular overlay platforms, but overLay is built to be small and transparent:

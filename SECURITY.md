@@ -2,6 +2,8 @@
 
 > English original. German version: [SECURITY.de.md](SECURITY.de.md)
 
+> **Paused.** overLay is not maintained at the moment and this repository is archived. Reports cannot be received and there are no security fixes, v0.1.0 included.
+
 ## Reporting a vulnerability
 
 Please **do not** open a public issue. Report vulnerabilities privately through GitHub: repository → *Security* → *Report a vulnerability*.

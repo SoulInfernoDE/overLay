@@ -2,6 +2,8 @@
 
 > Deutsche Fassung. Englisches Original: [SECURITY.md](SECURITY.md)
 
+> **Pausiert.** overLay wird derzeit nicht gepflegt, und dieses Repository ist archiviert. Meldungen können nicht empfangen werden, und es gibt keine Sicherheitskorrekturen, auch nicht für v0.1.0.
+
 ## Eine Schwachstelle melden
 
 Bitte **kein** öffentliches Issue eröffnen. Melde Schwachstellen vertraulich über GitHub: Repository → *Security* → *Report a vulnerability*.
